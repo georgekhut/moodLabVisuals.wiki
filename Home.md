@@ -23,7 +23,8 @@ The MoodLab custom parameters for a tank are exporting OSC CHOPS by default but 
 
 ## Playback OSC data from Max
 
-* Drop filein and timeline CHOPs (see recorder.toe for sample)
+* In general all you need is to drop filein and timeline CHOPs (see recorder.toe for sample) and select your data file in the filin CHOP parameter
 
-(note you can do this in /controller/network in moodlab.toe as well once confident)
+NOTE the app is set to run live data by default but this can be overriden by the MOCK variable in the batch file. Set MOCK=1 and the most recently configured data file will loop instead
+
 
